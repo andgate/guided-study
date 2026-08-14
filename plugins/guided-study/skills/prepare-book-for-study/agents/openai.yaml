@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Book for Study"
+  short_description: "Prepare uploaded PDFs for Guided Study"
+  default_prompt: "Use $prepare-book-for-study to prepare this uploaded PDF for guided study."

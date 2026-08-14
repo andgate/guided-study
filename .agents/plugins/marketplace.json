@@ -1,0 +1,20 @@
+{
+  "name": "guided-study",
+  "interface": {
+    "displayName": "Guided Study"
+  },
+  "plugins": [
+    {
+      "name": "guided-study",
+      "source": {
+        "source": "local",
+        "path": "./plugins/guided-study"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

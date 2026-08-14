@@ -1,0 +1,33 @@
+{
+  "name": "guided-study",
+  "version": "0.1.0",
+  "description": "Prepare uploaded PDFs for multimodal study, guide learners through prepared books one question at a time, preserve progress, and publish understood material for spaced-repetition review.",
+  "author": {
+    "name": "Guided Study contributors"
+  },
+  "keywords": [
+    "education",
+    "guided-reading",
+    "pdf",
+    "study",
+    "flashcards",
+    "spaced-repetition"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Guided Study",
+    "shortDescription": "Read actively and retain what you understand",
+    "longDescription": "Guided Study prepares outlined PDFs as multimodal book workspaces, then leads an attentive, resumable reading workflow. It asks one purposeful question at a time, helps the learner reach understanding, stages durable knowledge as flashcards, and publishes coherent batches to Quizlet.",
+    "developerName": "Guided Study contributors",
+    "category": "Education",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Prepare this uploaded PDF for Guided Study",
+      "Continue studying my prepared book",
+      "Start guided study for a prepared book"
+    ]
+  }
+}

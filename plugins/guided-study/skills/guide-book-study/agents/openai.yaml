@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guided Book Study"
+  short_description: "Study prepared books through guided reading"
+  default_prompt: "Use $guide-book-study to continue studying my prepared book."
